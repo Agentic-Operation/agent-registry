@@ -12,7 +12,7 @@ import pytest
 
 REG = Path(__file__).resolve().parents[1] / "src" / "registry" / "registry.py"
 SKILL_ID = "dea:information-system-function-insight-generation"
-EXT_NS = "https://github.com/technehub-labs/dea-catalog-agent-foundry/extensions/"
+EXT_NS = "https://github.com/Agentic-Operation/.github/extensions/"
 
 
 def _conformance_checkout():
